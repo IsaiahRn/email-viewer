@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emailviewer;
+
+// Minimal email message schema for the practical test.
+message EmailMessage {
+  string sender_name = 1;
+  string sender_email_address = 2;
+  string subject = 3;
+  string body = 4;
+  bytes attached_image = 5;
+  string body_hash = 6;   // SHA-256 hex of body (UTF-8)
+  string image_hash = 7;  // SHA-256 hex of attached_image bytes
+}
